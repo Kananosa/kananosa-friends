@@ -1,0 +1,27 @@
+name: 申请友链
+description: 填表申请加入 kananosa.com 友链
+title: "[友链] "
+labels: ["friend"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: 介绍
+  - type: input
+    id: avatar
+    attributes:
+      label: 头像
+      placeholder: https://example.com/avatar.png
